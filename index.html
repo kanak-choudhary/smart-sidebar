@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUNCH | Smart Sidebar</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <aside class="sidebar" id="sidebar">
+        <!-- Branding Section -->
+        <div class="sidebar-header">
+            <div class="logo-box">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <span class="brand-name">PUNCH</span>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="sidebar-nav">
+            <ul id="menuList">
+                <li class="menu-item active" data-name="Dashboard">
+                    <a href="#">
+                        <i class="fas fa-th-large"></i>
+                        <span class="menu-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="menu-item dropdown" data-name="Create">
+                    <a href="javascript:void(0)" class="dropdown-toggle">
+                        <i class="fas fa-plus-square"></i>
+                        <span class="menu-text">Create</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#"><i class="fas fa-file-alt"></i> Article</a></li>
+                        <li><a href="#"><i class="fas fa-file-word"></i> Document</a></li>
+                        <li><a href="#"><i class="fas fa-desktop"></i> Slides</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item dropdown" data-name="Account">
+                    <a href="javascript:void(0)" class="dropdown-toggle">
+                        <i class="fas fa-user-circle"></i>
+                        <span class="menu-text">Account</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#"><i class="fas fa-shield-alt"></i> Security</a></li>
+                        <li><a href="#"><i class="fas fa-credit-card"></i> Billing</a></li>
+                    </ul>
+                </li>
+                <li class="menu-item dropdown" data-name="Profile">
+                    <a href="javascript:void(0)" class="dropdown-toggle">
+                        <i class="fas fa-id-card"></i>
+                        <span class="menu-text">Profile</span>
+                        <i class="fas fa-chevron-right arrow"></i>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="#"><i class="fas fa-user"></i> My Profile</a></li>
+                        <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item" data-name="Notifications">
+                    <a href="#">
+                        <i class="fas fa-bell"></i>
+                        <span class="menu-text">Notifications</span>
+                    </a>
+                </li>
+                <li class="menu-item" data-name="Favourites">
+                    <a href="#">
+                        <i class="fas fa-heart"></i>
+                        <span class="menu-text">Favourites</span>
+                    </a>
+                </li>
+                <li class="menu-item" data-name="Products">
+                    <a href="#">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="menu-text">Products</span>
+                    </a>
+                </li>
+
+
+            </ul>
+
+            <!-- Floating Active Indicator -->
+            <div class="active-indicator" id="indicator"></div>
+        </nav>
+    </aside>
+
+    <main class="content">
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
